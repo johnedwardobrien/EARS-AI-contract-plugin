@@ -1,6 +1,6 @@
 # EARS (Easy Approach to Requirements Syntax) AI Contract Maintainer Plugin
 
-Pronounced E-A-R-S
+Pronounced E-A-R-S. EARS Contract for short.
 
 A Cursor plugin that keeps another Cursor plugin logically consistent. It turns every logic-bearing markdown file (skills, rules, references, agents, commands) into one master document of chained EARS statements and checks each later change against that document.
 
